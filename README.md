@@ -17,19 +17,19 @@ The Maker-ESP32 is a high-performance controller developed by NULLLAB, based on 
 
 ## Technical Specifications
 
-| Feature           | Details                                                      |
-| ----------------- | ------------------------------------------------------------ |
+| Feature           | Details                                                          |
+| ----------------- | ---------------------------------------------------------------- |
 | Core Module       | ESP32-WROOM-32E (Integrated 2.4 GHz Wi-Fi & Dual-mode Bluetooth) |
-| Memory            | 448KB ROM, 520KB SRAM, 4MB Flash                             |
-| Input Voltage     | DC 6V – 16V (Standard 5.5-2.1mm DC Jack)                     |
-| Motor Driver      | Toshiba Professional Driver Chip                             |
-| Max Current       | Up to 3.5A (Single Motor)                                    |
-| Dimensions        | 80mm × 57mm (PCB Thickness: 1.6mm)                           |
-| Weight            | 35g (Net)                                                    |
-| Mounting          | M4 Holes, LEGO Compatible                                    |
-| Motor Pin         | M1(27, 13) M2(4, 2) M3(17, 12) M4(14, 15)                    |
-| Servo Pin         | 25, 26, 32, 33                                               |
-| Stepper Motor Pin | Stepper Motor1(27, 13, 2, 4) Stepper Motor2(17, 12, 14, 15)  |
+| Memory            | 448KB ROM, 520KB SRAM, 4MB Flash                                 |
+| Input Voltage     | DC 6V – 16V (Standard 5.5-2.1mm DC Jack)                         |
+| Motor Driver      | Toshiba Professional Driver Chip                                 |
+| Max Current       | Up to 3.5A (Single Motor)                                        |
+| Dimensions        | 80mm × 57mm (PCB Thickness: 1.6mm)                               |
+| Weight            | 35g (Net)                                                        |
+| Mounting          | M4 Holes, LEGO Compatible                                        |
+| Motor Pin         | M1(27, 13) M2(4, 2) M3(17, 12) M4(14, 15)                        |
+| Servo Pin         | 25, 26, 32, 33                                                   |
+| Stepper Motor Pin | Stepper Motor1(27, 13, 2, 4) Stepper Motor2(17, 12, 14, 15)      |
 
 ## Hardware Interface Map
 
@@ -52,7 +52,6 @@ The board is rich with specialized ports to minimize messy wiring.
 - 4 x DC Motor Ports (PH2.0 Interface).
 
 - 2 x Stepper Motor Ports.
-
   **Notes:**  stepper1 shares the same IO pins with M1 and M2, and stepper2 shares pins with M3 and M4, so they cannot be used simultaneously. When using the motors, ensure the DC jack is powered externally (6-16V) and, if using the M3/M4 motors, set the toggle switch to the motor side.
 
 ### Actuators & Display
@@ -78,9 +77,34 @@ The board is rich with specialized ports to minimize messy wiring.
 
 [Click to download the servo sample program](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/servoTest.zip)
 
-[Click to download the comprehensive sample program for motor servos](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/motorServotTest.zip)
+[Click to download the comprehensive sample program for motor servos](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/motorServoTest.zip)
 
 [Click to download the stepper motor sample program](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/stepperTest.zip)
+
+Maker-ESP32 driver 42 Stepper motor
+
+**Install the library**: In the Arduino IDE, go through "Project" → "Load Library" → "Manage Library", search and find **AccelStepper**, select **version 1.64**, and click Install.
+
+[Click to download the 42 stepper motor sample program](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/42StepperTest.zip)
+
+**Port Correspondence**
+
+| Motor line function | Stepper1 pin | Stepper2 pin |
+|:-------------------:|:------------:|:------------:|
+| A+                  | A01 (27)     | B01 (17)     |
+| A-                  | A02 (13)     | B02 (12)     |
+| B+                  | A03 (2)      | B03 (14)     |
+| B-                  | A04 (4)      | B04 (15)     |
+
+**Wiring Steps**
+
+1. Connect the four motor wires to the corresponding ports according to the table above.
+
+2. Dial the **Motor and IO Switch** on the board to **ON (motor direction).**
+
+3. Connect the **6-16V** power supply with the DC head and turn on the power switch.
+
+4. If the motor rotates in the opposite direction as expected, the two wires of any phase can be swapped (e.g. A+ and A- interchangeable) or the direction can be modified via software.
 
 ## Advanced Features & Critical Notes
 
