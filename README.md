@@ -81,11 +81,11 @@ The board is rich with specialized ports to minimize messy wiring.
 
 [Click to download the stepper motor sample program](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/stepperTest.zip)
 
-Maker-ESP32 driver 42 Stepper motor
+Maker-ESP32 driver NEMA 17 Stepper motor
 
 **Install the library**: In the Arduino IDE, go through "Project" → "Load Library" → "Manage Library", search and find **AccelStepper**, select **version 1.64**, and click Install.
 
-[Click to download the 42 stepper motor sample program](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/42StepperTest.zip)
+[Click to download the NEMA 17 stepper motor sample program](https://github.com/nulllaborg/maker-esp32/releases/download/v1.0.0/17NemaStepperTest.zip)
 
 **Port Correspondence**
 
