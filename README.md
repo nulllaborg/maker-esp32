@@ -106,6 +106,8 @@ Maker-ESP32 driver NEMA 17 Stepper motor
 
 4. If the motor rotates in the opposite direction as expected, the two wires of any phase can be swapped (e.g. A+ and A- interchangeable) or the direction can be modified via software.
 
+5. When using a stepper motor, if the speed of the stepper motor is slow, please add heat sinks to the motor driver chip by yourself
+
 ## Advanced Features & Critical Notes
 
 ### Motor and IO Switch (Multi-purpose Selector)
