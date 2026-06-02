@@ -89,12 +89,12 @@ Maker-ESP32 driver NEMA 17 Stepper motor
 
 **Port Correspondence**
 
-| Motor line function | Stepper1 pin | Stepper2 pin |
-|:-------------------:|:------------:|:------------:|
-| A+                  | A01 (27)     | B01 (17)     |
-| A-                  | A02 (13)     | B02 (12)     |
-| B+                  | A03 (2)      | B03 (14)     |
-| B-                  | A04 (4)      | B04 (15)     |
+| Motor line function | Stepper1 pin | Stepper2 pin                         |
+|:-------------------:|:------------:|:------------------------------------:|
+| A+                  | A01 (27)     | B01 (17)                             |
+| A-                  | A02 (13)     | B02 (12)                             |
+| B+                  | A03 (4)      | B03 (15)                             |
+| B-                  | A04 (2)      | B04 (14) |
 
 **Wiring Steps**
 
